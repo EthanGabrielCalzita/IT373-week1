@@ -1,0 +1,5 @@
+✔ Python version: 3.x verified
+✔ Virtual environment active
+✔ Django version: 4.x installed
+✔ runserver working (http://127.0.0.1:8000)
+✔ Git remote set and verified with `git remote -v`
